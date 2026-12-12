@@ -71,7 +71,7 @@ Check out: https://bellingcat.gitbook.io/toolkit
 
 | Technique       | Tool / Command                     |
 | --------------- | ---------------------------------- |
-| Username search | `usersearch.org`, BrandYourself    |
+| Username search | [UserSearch.com](https://usersearch.com/), BrandYourself    |
 | Email patterns  | `hunter.io`, `email-format.com`    |
 | Social profiles | `site:linkedin.com "First Last"`   |
 | Photo match     | Google/TinEye reverse image search |
